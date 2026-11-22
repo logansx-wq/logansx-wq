@@ -28,4 +28,4 @@ Transformo dados brutos e processos complexos em indicadores claros para tomada 
 
 ### Como me encontrar
 
-* **LinkedIn:** [linkedin.com/in/seu-perfil-aqui](https://www.linkedin.com/in/matheus-mariano-ti/) 
+* **LinkedIn:** [https://www.linkedin.com/in/matheus-mariano-ti/](https://www.linkedin.com/in/matheus-mariano-ti/) 
