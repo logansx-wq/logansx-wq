@@ -17,6 +17,8 @@ Transformo dados brutos e processos complexos em indicadores claros para tomada 
 
 ### Projetos em Destaque no Portfólio
 
+* **[Dashboard de Operações e SLA — Central de Chamados (Processos TI)](https://github.com/logansx-wq/dashboard-chamados-processos-ti)**
+  * Solução de BI desenvolvida no Power BI sobre uma base de 18.000 chamados (N1 e N2), com modelagem Star Schema, cálculos de SLA ponderado por turno, controle de *aging* de backlog, análise de produtividade por analista, CSAT e taxa de reabertura.
 * **[Dashboard de Inteligência Operacional e Gerencial para Barbearia](https://github.com/logansx-wq/dashboard-barbearia)**
   * Solução *end-to-end* de BI com sanitização de dados transacionais via Python (Pandas), modelagem Star Schema e 4 módulos interativos no Power BI (Saúde Financeira, Metas e Comissões, Retenção de Clientes e Controle de Estoque).
 * **[Pipeline de Monitoramento Operacional & SLA (Jira API + Supabase)](https://github.com/logansx-wq/estudo-dados/tree/main/jira-sla-analytics-pipeline)**
