@@ -25,7 +25,7 @@ Transformo dados brutos e processos complexos em indicadores claros para tomada 
   * Pipeline *end-to-end* em Python que extrai históricos de transições (`changelog`) da API REST do Jira Cloud com carga idempotente (`UPSERT`) em `JSONB` no PostgreSQL em nuvem (Supabase) e aplica regras de calendário útil, expurgo de pausas e detecção de gargalos em SQL avançado.
 * **[Pipeline Medalhão & Análise de Dados de Consumo](https://github.com/logansx-wq/estudo-dados/tree/main/pipeline_medalhao_consumidor)**
   * Estruturação de fluxo analítico em camadas (Bronze, Silver, Gold) com tratamento, padronização e modelagem voltada para indicadores de negócio.
-* **[Análise Exploratória & Padronização de Dados com Pandas](https://github.com/logansx-wq/estudo-dados/tree/main/analise-de-dados-pandas)**
+* **[Análise Exploratória & Padronização de Dados com Pandas](https://github.com/logansx-wq/estudo-dados/tree/master/estudo-analise-dados-pandas)**
   * Limpeza, tratamento de inconsistências e geração de métricas operacionais utilizando Python e Pandas.
 
 ---
